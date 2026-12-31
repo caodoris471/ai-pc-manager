@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI 电脑管家"
+  short_description: "每天只读巡检 Windows 的 C 盘空间，比较增长并提示处理方向"
+  default_prompt: "使用 $ai-pc-manager 扫描 C 盘，汇报余量、近期增长与排查建议，不自动删除。"
